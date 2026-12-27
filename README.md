@@ -44,3 +44,7 @@ npm start
 
 胡安格 HUNAG — 唱歌的人 × 做軟體的人（Taiwan）
 網站・系統・AI 工具開發接案中，合作請私訊 Instagram [@hunagsing](https://www.instagram.com/hunagsing/)
+## 付款與響應式導覽
+
+- 正式站不提供手動「已付款」勾選解鎖；結帳送出後須經付款頁流程處理，測試付款僅限 localhost 開發環境。
+- 螢幕寬度 768px 以下顯示漢堡選單按鈕（`script.js` 注入、`style.css` 樣式），可展開／收合主導覽，並支援點選連結、Esc 與放大視窗時自動關閉。
