@@ -506,10 +506,10 @@ body.cosmic-enhanced:after{content:"";position:fixed;inset:0;pointer-events:none
 /* Responsive hamburger navigation */
 .nav-toggle{display:none}
 @media (max-width:768px){
-.navbar{flex-wrap:wrap;position:relative}
+.navbar{flex-wrap:wrap;z-index:1000}
 .nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:auto;padding:10px;border:1px solid #c8b57e;border-radius:8px;background:transparent;cursor:pointer}
 .nav-toggle span{display:block;width:100%;height:2px;background:#c8b57e}
 .navbar .main-nav{display:none;flex-basis:100%;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding:12px 0}
-.navbar.nav-open{background:#0b0f20;z-index:50}.navbar.nav-open .main-nav{display:flex;background:#0b0f20}
+.navbar.nav-open{background:#0b0f20;z-index:1000}.navbar.nav-open .main-nav{display:flex;background:#0b0f20;position:relative;z-index:1001}
 .navbar .main-nav a{padding:10px 4px}
 }
