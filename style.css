@@ -503,3 +503,13 @@ body.cosmic-enhanced:after{content:"";position:fixed;inset:0;pointer-events:none
 @media(prefers-reduced-motion:reduce){.cosmic-galaxies,.cosmic-field,.cosmic-dust{animation:none}}
 .checkout-check-row{display:flex!important;grid-template-columns:none!important;align-items:center;gap:10px!important;padding:12px 14px;border:1px solid rgba(218,195,139,.12);border-radius:10px;background:rgba(255,255,255,.02)}
 .checkout-check-row input{width:auto!important;margin:0!important;accent-color:#d9c28a}.checkout-check-row span{color:#d8d0c2}.checkout-dev-paid{display:flex!important;align-items:flex-start;gap:12px;padding:16px 18px;border:1px dashed rgba(218,195,139,.45);border-radius:12px;background:rgba(218,195,139,.055);cursor:pointer;margin-top:18px}.checkout-dev-paid input{width:auto!important;margin-top:4px!important;accent-color:#d9c28a}.checkout-dev-paid span{display:flex;flex-direction:column;gap:5px}.checkout-dev-paid strong{color:#ead9ad}.checkout-dev-paid small{color:rgba(238,233,220,.5);line-height:1.7}
+/* Responsive hamburger navigation */
+.nav-toggle{display:none}
+@media (max-width:768px){
+.navbar{flex-wrap:wrap;position:relative}
+.nav-toggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-left:auto;padding:10px;border:1px solid #c8b57e;border-radius:8px;background:transparent;cursor:pointer}
+.nav-toggle span{display:block;width:100%;height:2px;background:#c8b57e}
+.navbar .main-nav{display:none;flex-basis:100%;width:100%;flex-direction:column;align-items:stretch;gap:4px;padding:12px 0}
+.navbar.nav-open .main-nav{display:flex}
+.navbar .main-nav a{padding:10px 4px}
+}
