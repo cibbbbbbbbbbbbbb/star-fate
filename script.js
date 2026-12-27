@@ -244,3 +244,27 @@ function backToOracle(){
   };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bind,{once:true});else bind();
 })();
+// Responsive hamburger navigation (shared by pages loading script.js)
+(function initResponsiveNav(){
+const init=()=>{
+const navbar=document.querySelector('.navbar');
+const nav=navbar?.querySelector('.main-nav');
+if(!navbar||!nav||navbar.querySelector('.nav-toggle'))return;
+if(!nav.id)nav.id='main-nav';
+const toggle=document.createElement('button');
+toggle.type='button';
+toggle.className='nav-toggle';
+toggle.setAttribute('aria-label','開啟或關閉導覽選單');
+toggle.setAttribute('aria-controls',nav.id);
+toggle.setAttribute('aria-expanded','false');
+toggle.innerHTML='<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>';
+nav.before(toggle);
+const close=()=>{navbar.classList.remove('nav-open');toggle.setAttribute('aria-expanded','false');};
+toggle.addEventListener('click',()=>{const open=navbar.classList.toggle('nav-open');toggle.setAttribute('aria-expanded',String(open));});
+nav.addEventListener('click',event=>{if(event.target.closest('a'))close();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')close();});
+window.addEventListener('resize',()=>{if(window.innerWidth>768)close();});
+};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});
+else init();
+})();
